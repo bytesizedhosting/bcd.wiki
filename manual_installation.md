@@ -1,29 +1,37 @@
 
 ### Step 01 - Update and upgrade packages
+```
 apt-get update
 apt-get upgrade
-
+```
 ### Step 02 - Install Docker dependencies
+```
 apt-get install -y apt-transport-https ca-certificates curl
-
+```
 ### Step 03 - Get Docker key
+```
 apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
-
+```
 ### Step 04 - Add the Docker repository to APT sources:
+```
 apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'
-
+```
 ### Step 05 - Update the package database with the Docker packages from the newly added repo:
+```
 apt-get update
-
+```
 ### Step 06 - Make sure we are about to install from the Docker repo instead of the default Ubuntu 16.04 repo:
+```
 apt-cache policy docker-engine
-
+```
 ### Step 07 - Install Docker
+```
 apt-get install -y docker-engine
-
+```
 ### Step 08 - Checked that docker is installed, the daemon started, and the process enabled to start on boot:
+```
 systemctl status docker
-
+```
 ### Step 09 - Download BCD and BCD-Proxy
 curl -o /usr/local/bin/bcd https://download.bytesized-hosting.com/bcd
 chmod +x /usr/local/bin/bcd
