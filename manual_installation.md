@@ -64,7 +64,7 @@ INFO[0000] Initialization run completed, please start the daemon normally.
 curl -o /lib/systemd/system/bcd.service https://download.bytesized-hosting.com/bcd.service
 curl -o /lib/systemd/system/bcd-proxy.service https://download.bytesized-hosting.com/bcd-proxy.service
 ```
-##Step 14 - Editing with nano the bcd.service file because if you open the bcd.service file with nano on the 6th line of code there is again mentioned the user bytesized. So i change via nano the 6th line from "User=bytesized" to "User=USERNAME”
+## Step 14 - Editing with nano the bcd.service file because if you open the bcd.service file with nano on the 6th line of code there is again mentioned the user bytesized. So i change via nano the 6th line from "User=bytesized" to "User=USERNAME”
 nano /lib/systemd/system/bcd.service
 
 Also edit /lib/systemd/system/bcd-proxy.service and turn ExecStart=/usr/local/bin/bcd-proxy into ExecStart=/usr/local/bin/bcd-proxy --username USERNAME
