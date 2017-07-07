@@ -59,6 +59,7 @@ INFO[0000] Initialization run completed, please start the daemon normally.
 ```
 
 ## Step 13 - Downloading the bcd.service & bcd-proxy.service files:
+
 ```
 curl -o /lib/systemd/system/bcd.service https://download.bytesized-hosting.com/bcd.service
 curl -o /lib/systemd/system/bcd-proxy.service https://download.bytesized-hosting.com/bcd-proxy.service
